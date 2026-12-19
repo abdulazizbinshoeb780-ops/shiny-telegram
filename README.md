@@ -1,1 +1,1 @@
-# shiny-telegram
+print("Hello world")
